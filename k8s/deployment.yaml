@@ -33,7 +33,7 @@ spec:
 
           # Public Docker Hub image.
           # Change v1 to v2 in GitHub during your defense.
-          image: wil42/playground:v1
+          image: wil42/playground:v2
 
           # Always check the registry when starting the container.
           imagePullPolicy: Always
